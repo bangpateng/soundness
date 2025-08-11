@@ -27,3 +27,9 @@ soundnessup update
 soundness-cli import-key --name my-key --mnemonic "Your Pharse"
 ```
 
+### Create New Key/Pubkey (Data Baru)
+
+```
+soundness-cli generate-key --name "my-key"
+```
+
